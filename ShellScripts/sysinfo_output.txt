@@ -1,0 +1,22 @@
+==========================================
+       SYSTEM INFORMATION REPORT
+==========================================
+Name: Dheeraj Kumar
+Roll Number: 2601410002
+Date: Sun Dec  6 18:43:20 UTC 2026
+
+===== CPU INFORMATION =====
+Model name:                              13th Gen Intel(R) Core(TM) i7-13620H
+Core(s) per socket:                      8
+Socket(s):                               1
+
+===== MEMORY INFORMATION =====
+Total Memory: 7.6Gi
+Used Memory: 560Mi
+
+===== TOP 3 PROCESSES BY CPU USAGE =====
+     43 systemd-journal  0.6
+      7 init             0.2
+      1 systemd          0.0
+
+Report generated successfully.
