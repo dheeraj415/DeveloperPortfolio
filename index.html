@@ -1,0 +1,320 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dheeraj Kumar | Cybersecurity Portfolio</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #080e19;
+            color: #e2e8f0;
+            line-height: 1.7;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            padding: 20px 8%;
+            border-bottom: 1px solid #233044;
+        }
+
+        nav strong {
+            color: #57dfba;
+            font-family: monospace;
+            font-size: 20px;
+        }
+
+        a {
+            color: #57dfba;
+            text-decoration: none;
+        }
+
+        nav a {
+            margin: 0 10px;
+        }
+
+        header {
+            padding: 90px 8%;
+            background: radial-gradient(
+                ellipse at top right,
+                #123835,
+                transparent 65%
+            );
+        }
+
+        header h1 {
+            font-size: clamp(38px, 7vw, 76px);
+            margin: 10px 0;
+            color: white;
+        }
+
+        .accent {
+            color: #57dfba;
+        }
+
+        p {
+            color: #a1b1c5;
+        }
+
+        .button {
+            display: inline-block;
+            padding: 12px 22px;
+            border: 1px solid #57dfba;
+            border-radius: 6px;
+            margin: 10px 8px 0 0;
+        }
+
+        .primary {
+            background: #57dfba;
+            color: #081812;
+            font-weight: bold;
+        }
+
+        section {
+            padding: 45px 8%;
+            border-top: 1px solid #233044;
+        }
+
+        h2 {
+            font-size: 27px;
+        }
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .skills span {
+            padding: 8px 15px;
+            background: #0f201f;
+            border: 1px solid #29433f;
+            border-radius: 6px;
+            color: #a0e4d3;
+        }
+
+        .projects {
+            display: grid;
+            grid-template-columns:
+                repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: #111b2a;
+            border: 1px solid #253548;
+            padding: 25px;
+            border-radius: 10px;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: #57dfba;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            border-top: 1px solid #233044;
+            color: #8290a4;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <strong>DK / PORTFOLIO</strong>
+
+        <div>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <header>
+        <span class="accent">
+            COMPUTER SCIENCE | CYBERSECURITY
+        </span>
+
+        <h1>Dheeraj Kumar<span class="accent">.</span></h1>
+
+        <h3>B.Tech CSE (Cybersecurity)</h3>
+
+        <p>
+            K.R. Mangalam University |
+            Batch 2026–2030
+        </p>
+
+        <p>
+            Exploring technology, building projects
+            and learning to secure the digital world.
+        </p>
+
+        <a class="button primary" href="#projects">
+            Explore Projects
+        </a>
+
+        <a class="button" href="Portfolio/resume.pdf">
+            View Resume
+        </a>
+    </header>
+
+    <section id="about">
+
+        <h2><span class="accent">01 /</span> About Me</h2>
+
+        <p>
+            I am a first-year Computer Science and
+            Engineering student specialising in
+            Cybersecurity at K.R. Mangalam University.
+
+            I am interested in programming, Linux,
+            network security and secure application
+            development. My goal is to develop practical
+            technical skills and become a cybersecurity
+            professional.
+        </p>
+
+    </section>
+
+    <section id="skills">
+
+        <h2><span class="accent">02 /</span> Technical Skills</h2>
+
+        <div class="skills">
+            <span>Python</span>
+            <span>Linux</span>
+            <span>Bash</span>
+            <span>Git</span>
+            <span>GitHub</span>
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>REST APIs</span>
+            <span>JSON</span>
+            <span>NumPy</span>
+            <span>Pandas</span>
+            <span>Matplotlib</span>
+        </div>
+
+    </section>
+
+    <section id="projects">
+
+        <h2><span class="accent">03 /</span> Projects</h2>
+
+        <div class="projects">
+
+            <article class="card">
+                <span class="accent">CAPSTONE PROJECT</span>
+
+                <h3>DeveloperPortfolio</h3>
+
+                <p>
+                    Linux system documentation,
+                    Bash automation scripts,
+                    REST API interaction,
+                    JSON analysis and professional
+                    portfolio development.
+                </p>
+
+                <a href="https://github.com/dheeraj415/DeveloperPortfolio"
+                   target="_blank" rel="noopener">
+                    View Repository →
+                </a>
+            </article>
+
+            <article class="card">
+                <span class="accent">PYTHON PROJECT</span>
+
+                <h3>Weekly Study Time Tracker</h3>
+
+                <p>
+                    A menu-driven Python application
+                    with CSV storage, statistical
+                    analysis and data visualization.
+                </p>
+
+                <a href="https://github.com/dheeraj415/weekly-study-tracker"
+                   target="_blank" rel="noopener">
+                    View Repository →
+                </a>
+            </article>
+
+            <article class="card">
+                <span class="accent">WEB DEVELOPMENT</span>
+
+                <h3>SkillHub</h3>
+
+                <p>
+                    An online learning platform
+                    developed using web technologies.
+                </p>
+
+                <a href="https://github.com/dheeraj415/skillhub-assignment-5"
+                   target="_blank" rel="noopener">
+                    View Repository →
+                </a>
+            </article>
+
+        </div>
+    </section>
+
+    <section id="roadmap">
+
+        <h2><span class="accent">04 /</span> Learning Roadmap</h2>
+
+        <p>
+            My semester-wise plan for learning
+            computer science, networking and
+            cybersecurity.
+        </p>
+
+        <a href="Portfolio/learning_roadmap.md">
+            View Learning Roadmap →
+        </a>
+
+    </section>
+
+    <section id="contact">
+
+        <h2><span class="accent">05 /</span> Contact</h2>
+
+        <p>
+            GitHub:
+            <a href="https://github.com/dheeraj415">
+                github.com/dheeraj415
+            </a>
+        </p>
+
+        <p>
+            LinkedIn:
+            <a href="https://www.linkedin.com/in/dheeraj-kumar-159122431/">
+                Dheeraj Kumar
+            </a>
+        </p>
+
+    </section>
+
+    <footer>
+        &copy; 2026 Dheeraj Kumar |
+        K.R. Mangalam University
+    </footer>
+
+</body>
+</html>
