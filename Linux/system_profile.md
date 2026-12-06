@@ -20,8 +20,10 @@
 | Available RAM | 7.0 GiB |
 | Used RAM | 589 MiB |
 | Swap Memory | 2.0 GiB |
-| Virtual Storage | 1 TB |
-| Storage Type | Virtual Disk (WSL2) |
+| Physical Storage | 512 GB |
+| Storage Type | SSD |
+| Storage Model | Micron MTFDKCD512TFK |
+| Virtual Storage (WSL2) | 1 TiB |
 | Operating System | Ubuntu 24.04.5 LTS |
 | OS Codename | Noble Numbat |
 | Kernel Version | 6.18.58.1-microsoft-standard-WSL2 |
@@ -35,6 +37,7 @@
 - `lsblk` - Displays storage devices.
 - `uname -a` - Displays kernel information.
 - `cat /etc/os-release` - Displays OS information.
+- `Get-PhysicalDisk` - Displays physical storage information using Windows PowerShell.
 
 ## System Environment
 
